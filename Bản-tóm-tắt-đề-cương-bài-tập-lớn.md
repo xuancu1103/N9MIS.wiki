@@ -24,9 +24,7 @@ Các công cụ đo lường hành vi khách hàng như Google Analytics hoặc 
 Hệ thống quản lý quan hệ khách hàng (CRM) sẽ tự động ghi nhận thông tin về khách hàng từ các nguồn khác nhau như fanpage Facebook, website, và sàn thương mại điện tử. Những thông tin này bao gồm lịch sử tương tác, sản phẩm khách hàng quan tâm, và chi tiết giao dịch.
 Thông qua việc lưu trữ và phân tích dữ liệu trong CRM, hệ thống có thể đánh giá tiềm năng của từng khách hàng, từ đó giúp doanh nghiệp đưa ra các quyết định tiếp thị và bán hàng chính xác hơn.
 
-4. Chăm sóc khách hàng và t
-![z5940992073115_3e676c2ca32519ff56f979ea02771201](https://github.com/user-attachments/assets/473fc997-9484-4f67-af39-5ba43a623423)
-ối ưu hóa sau bán hàng
+4. Chăm sóc khách hàng và tối ưu hóa sau bán hàng
 Sau khi khách hàng hoàn tất giao dịch, thông tin sẽ tiếp tục được sử dụng để thực hiện các chiến lược chăm sóc khách hàng như gửi email cảm ơn, gợi ý sản phẩm phù hợp, hoặc cung cấp các ưu đãi đặc biệt.
 CRM cũng giúp theo dõi toàn bộ hành trình của khách hàng, từ lúc bắt đầu quan tâm đến sản phẩm cho đến khi hoàn tất mua hàng, giúp duy trì mối quan hệ lâu dài với khách hàng và tăng cường sự hài lòng.
 5. Đồng bộ hóa và quản lý hiệu quả quy trình kinh doanh
