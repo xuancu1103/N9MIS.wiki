@@ -6,9 +6,12 @@ Dương Xuân Cừ -
 Đỗ Hoài Nam - 
 Trần Đức Thắng – 
 
+
 Giáo viên hướng dẫn: ThS. Đỗ Oanh Cường
  
+
 TÓM TẮT ĐỀ TÀI:
+
 Đề tài này tập trung vào việc xây dựng một hệ thống website bán thiết bị điện tử, nhằm tối ưu hóa quy trình kinh doanh cho cửa hàng. Hệ thống sẽ bao gồm các chức năng quản lý toàn diện từ việc tiếp cận khách hàng, quảng bá sản phẩm đến xử lý đơn hàng, thanh toán và chăm sóc khách hàng. Website sẽ tích hợp các tính năng giúp người dùng dễ dàng tìm kiếm sản phẩm, đặt hàng và theo dõi trạng thái giao dịch.
 Ngoài ra, hệ thống sẽ lưu trữ và quản lý dữ liệu khách hàng, cung cấp công cụ hỗ trợ chăm sóc khách hàng hiệu quả, từ đó nâng cao trải nghiệm người dùng và tối ưu hóa hoạt động kinh doanh. Hệ thống sẽ tự động hóa các quy trình từ tiếp thị đến quản lý giao dịch, giúp cửa hàng tiết kiệm thời gian và tăng doanh số.
  
